@@ -1,0 +1,40 @@
+.umumi img {
+  width: 100%;
+}
+
+.umumi {
+  text-align: center;
+}
+
+.title {
+  font-size: 40px;
+  font-weight: 400px;
+  text-align: center;
+}
+
+.subtitle {
+  font-family: none;
+  font-weight: 800px;
+  text-align: center;
+  font-size: 45px;
+}
+
+.button {
+  padding: 30px 60px;
+  background-color: #0075ff;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 20px;
+}
+
+.scale {
+  display: flex;
+  justify-content: center;
+}
+.loqo {
+  display: flex;
+  justify-content: center;
+  margin-top: 49px;
+  gap: 60px;
+}
